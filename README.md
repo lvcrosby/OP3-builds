@@ -36,7 +36,7 @@ Invoke-WebRequest -UseBasicParsing 'https://github.com/lvcrosby/OP3-builds/relea
 **2. Check it.** This must say `True`. If it doesn't, download it once more. If it still doesn't, stop and tell the person.
 
 ```powershell
-(Get-FileHash "$dir\Farhold.exe" -Algorithm SHA256).Hash -eq '319CC755FBFE1CD7D099A068215B60D71C3C8A348E2B4F1AB086E8BE7A61C1EE'
+(Get-FileHash "$dir\Farhold.exe" -Algorithm SHA256).Hash -eq '4CD8DC8C1D96C8E80BA5DC9C1C57604F6890FE5F0C086FFC6A0FC1CF62843BC4'
 ```
 
 **3. Ask the person** which folder holds their Outpost 2 and OPU. Don't guess. Either of these is right:
@@ -68,7 +68,7 @@ To see later how things stand, without changing anything:
 ## Is this safe?
 
 - **The launcher.** The SHA-256 checksum of the current `Farhold.exe` is
-  `319CC755FBFE1CD7D099A068215B60D71C3C8A348E2B4F1AB086E8BE7A61C1EE`.
+  `4CD8DC8C1D96C8E80BA5DC9C1C57604F6890FE5F0C086FFC6A0FC1CF62843BC4`.
   It tells you that the download is complete and is the file this page means. It can't tell you whether to trust the people behind it.
 - **The builds.** The list of builds is signed with a key that is not on GitHub. The launcher refuses a list with a wrong signature, any build that differs from the list, and an older list than the one it knows. It checks a build again each time before it starts it.
 - **Your PC.** Everything goes into `%LOCALAPPDATA%\Farhold`, plus one entry in your Start menu. It needs no administrator rights, installs no service and doesn't start with Windows.
