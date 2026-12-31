@@ -2,11 +2,12 @@
 
 A colony game for Windows, still in the making, inspired by *Outpost 2: Divided Destiny*. This page is for friends who help to test it.
 
-There are only finished builds here, no source code. You download one small launcher. It gets the game, keeps it up to date and starts it.
+There are only finished builds here, no source code. You download one small launcher. It gets the game, keeps it up to date and starts it. The first time that is about 450 MB, nearly all of it art. An update is about 10 MB, or more when the art has changed.
 
 ## What you need
 
 - Windows 10 or 11, 64 bit, with a graphics card that supports Vulkan.
+- About 2 GB of free disk space.
 - Your own copy of Outpost 2, for example [from GOG](https://www.gog.com/en/game/outpost_2_divided_destiny), with the free community patch [OPU](https://outpost2.net/outpost2.html).
 
 The game takes its art and sound from your copy, and nothing of Outpost 2 is included here. Without a copy it still runs, with plain stand-in art.
@@ -36,7 +37,7 @@ Invoke-WebRequest -UseBasicParsing 'https://github.com/lvcrosby/OP3-builds/relea
 **2. Check it.** This must say `True`. If it doesn't, download it once more. If it still doesn't, stop and tell the person.
 
 ```powershell
-(Get-FileHash "$dir\Farhold.exe" -Algorithm SHA256).Hash -eq 'F86D980598BDA4118DC4695AEC9E618F137710DF0AB38A799B200863C5BE496D'
+(Get-FileHash "$dir\Farhold.exe" -Algorithm SHA256).Hash -eq 'B736F7834AD877BDD33E544E07C1A85191C0A7B178C59585C8DC17971A585960'
 ```
 
 **3. Ask the person** which folder holds their Outpost 2 and OPU. Don't guess. Either of these is right:
@@ -44,7 +45,7 @@ Invoke-WebRequest -UseBasicParsing 'https://github.com/lvcrosby/OP3-builds/relea
 - a folder with `Outpost 2` and `OPU` side by side in it
 - the game's own folder, with `Outpost2.exe` and `OPU` in it
 
-**4. Set it up** with that folder in place of the example. If the person has no Outpost 2, use `--setup none`.
+**4. Set it up** with that folder in place of the example. If the person has no Outpost 2, use `--setup none`. This downloads about 450 MB, so give it time. If it is stopped or fails, run it again: it goes on with the parts that are missing.
 
 ```powershell
 & "$dir\Farhold.exe" --setup 'C:\Games\Outpost 2' | Out-Host; "Result: $LASTEXITCODE"
@@ -68,9 +69,9 @@ To see later how things stand, without changing anything:
 ## Is this safe?
 
 - **The launcher.** The SHA-256 checksum of the current `Farhold.exe` is
-  `F86D980598BDA4118DC4695AEC9E618F137710DF0AB38A799B200863C5BE496D`.
+  `B736F7834AD877BDD33E544E07C1A85191C0A7B178C59585C8DC17971A585960`.
   It tells you that the download is complete and is the file this page means. It can't tell you whether to trust the people behind it.
-- **The builds.** The list of builds is signed with a key that is not on GitHub. The launcher refuses a list with a wrong signature, any build that differs from the list, and an older list than the one it knows. It checks a build again each time before it starts it.
+- **The builds.** The list of builds is signed with a key that is not on GitHub. The launcher refuses a list with a wrong signature, any build or art that differs from the list, and an older list than the one it knows. It checks a build again each time before it starts it.
 - **Your PC.** Everything goes into `%LOCALAPPDATA%\Farhold`, plus one entry in your Start menu. It needs no administrator rights, installs no service and doesn't start with Windows.
 - **Your Outpost 2.** Its files are only read, never changed and never sent anywhere.
 - **The internet.** The launcher only contacts GitHub. The game itself connects to a friend's PC when you join their game.
