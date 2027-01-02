@@ -2,12 +2,12 @@
 
 A colony game for Windows, still in the making, inspired by *Outpost 2: Divided Destiny*. This page is for friends who help to test it.
 
-There are only finished builds here, no source code. You download one small launcher. It gets the game, keeps it up to date and starts it. The first time that is about 450 MB, nearly all of it art. An update is about 10 MB, or more when the art has changed.
+There are only finished builds here, no source code. You download one small launcher. It gets the game, keeps it up to date and starts it. The first time that is up to 1 GB, nearly all of it art. An update is about 10 MB, or more when the art has changed.
 
 ## What you need
 
 - Windows 10 or 11, 64 bit, with a graphics card that supports Vulkan.
-- About 2 GB of free disk space.
+- About 4 GB of free disk space.
 - Your own copy of Outpost 2, for example [from GOG](https://www.gog.com/en/game/outpost_2_divided_destiny), with the free community patch [OPU](https://outpost2.net/outpost2.html).
 
 The game takes its art and sound from your copy, and nothing of Outpost 2 is included here. Without a copy it still runs, with plain stand-in art.
@@ -45,7 +45,7 @@ Invoke-WebRequest -UseBasicParsing 'https://github.com/lvcrosby/OP3-builds/relea
 - a folder with `Outpost 2` and `OPU` side by side in it
 - the game's own folder, with `Outpost2.exe` and `OPU` in it
 
-**4. Set it up** with that folder in place of the example. If the person has no Outpost 2, use `--setup none`. This downloads about 450 MB, so give it time. If it is stopped or fails, run it again: it goes on with the parts that are missing.
+**4. Set it up** with that folder in place of the example. If the person has no Outpost 2, use `--setup none`. This downloads up to 1 GB, so give it time. If it is stopped or fails, run it again: it goes on with the parts that are missing.
 
 ```powershell
 & "$dir\Farhold.exe" --setup 'C:\Games\Outpost 2' | Out-Host; "Result: $LASTEXITCODE"
@@ -77,6 +77,10 @@ To see later how things stand, without changing anything:
 - **The internet.** The launcher only contacts GitHub. The game itself connects to a friend's PC when you join their game.
 
 Please leave your virus scanner and Windows' protection switched on. If they block something, tell the person who sent you this link.
+
+## Credits
+
+The stars in some of the loading pictures ("Under Glass", "Shadowfall", "The Old Sun" and "Night Shift") come from the [HYG Database v4.1](https://github.com/astronexus/HYG-Database) by David Nash / Astronomy Nexus, which includes the Hipparcos, Yale Bright Star and Gliese catalogues. It is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: the stars are shown as seen from HIP 75535, with their distances and brightness worked out again, and colors, brightness and the position of New Terra are artistic estimates. The adapted star data and the sky layers made from it are under the same license. No endorsement is implied. The same credit comes with the game, in `data\new-art\loading\credits.json` of each build that has these pictures.
 
 ## Remove it
 
